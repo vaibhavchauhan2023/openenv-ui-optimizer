@@ -12,6 +12,7 @@ from ui_env import UILayoutEnv, UIAction
 API_KEY = os.getenv("HF_TOKEN") or os.getenv("API_KEY", "dummy_key")
 API_BASE_URL = os.getenv("API_BASE_URL", "https://router.huggingface.co/v1")
 MODEL_NAME = os.getenv("MODEL_NAME", "Qwen/Qwen2.5-72B-Instruct")
+LOCAL_IMAGE_NAME = os.getenv("LOCAL_IMAGE_NAME")
 
 # We will test the "easy" task first
 TASK_NAME = os.getenv("MY_ENV_TASK", "easy")
