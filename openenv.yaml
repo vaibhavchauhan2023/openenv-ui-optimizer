@@ -1,0 +1,12 @@
+version: "0.1.0"
+environment:
+  name: "UILayoutEnv"
+  description: "Adaptive UI Layout Optimizer - Rearranges UI elements based on interaction rules."
+  entrypoint: "ui_env:UILayoutEnv"
+  tasks:
+    - name: "easy"
+      description: "Move the checkout button to the bottom right corner."
+    - name: "medium"
+      description: "Arrange four elements into a standard Z-pattern layout."
+    - name: "hard"
+      description: "Sort elements vertically by semantic importance with no inversions."
